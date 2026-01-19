@@ -782,8 +782,10 @@ body {
 }
 
 .footer-section h3 {
-    font-size: 1.5rem;
+    font-size: 1.1rem;
     margin-bottom: 1rem;
+    word-break: break-word;
+    line-height: 1.4;
 }
 
 .footer-section h4 {
